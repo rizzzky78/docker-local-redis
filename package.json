@@ -1,0 +1,21 @@
+{
+  "name": "docker-local-redis",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "build": "bun build src/index.ts --outdir=dist --target=bun",
+    "check": "tsc --noEmit"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/ioredis": "^5.0.0",
+    "ioredis": "^5.8.2",
+    "redis": "^5.9.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
